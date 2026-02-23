@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astro - Registro Semántico</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+
+<body
+    class="bg-gradient-to-br from-[#d4a5ff] via-[#7b4397] to-[#2a0845] min-h-screen flex items-center justify-center p-4">
+
+    <main
+        class="bg-white rounded-[40px] shadow-2xl flex flex-col md:flex-row max-w-5xl w-full overflow-hidden min-h-[700px]">
+
+        <aside class="relative w-full md:w-5/12 min-h-[350px] md:min-h-full">
+            <figure class="absolute inset-0 w-full h-full">
+                <img src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?q=80&w=1000&auto=format&fit=crop"
+                    alt="Astronauta explorando un planeta púrpura" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-purple-900/30"></div>
+            </figure>
+
+            <section class="relative z-10 p-12 h-full flex flex-col justify-between text-white">
+                <header>
+                    <span class="text-xl font-bold tracking-tight">Astro</span>
+                </header>
+
+                <article class="mb-10">
+                    <h1 class="text-4xl font-bold leading-tight">
+                        Exploring new frontiers, <br>
+                        one step at a Time.
+                    </h1>
+                    <p class="mt-4 text-sm text-gray-200 font-light italic">Beyond Earth's grasp</p>
+                </article>
+            </section>
+        </aside>
+
+        <section class="w-full md:w-7/12 p-8 md:p-16 bg-white flex flex-col justify-center relative">
+
+            <nav class="md:absolute top-10 right-12 text-[11px] text-gray-400 text-right mb-6 md:mb-0">
+                Already a member? <a href="#" class="text-purple-600 font-bold hover:underline">Sign in</a>
+            </nav>
+
+            <header class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-800">Create Account</h2>
+            </header>
+
+            <section class="flex flex-col sm:flex-row gap-4 mb-10">
+                <button
+                    class="flex-1 flex items-center justify-center gap-3 bg-[#553198] text-white py-3.5 px-4 rounded-xl text-xs font-semibold hover:bg-[#44277a] transition-all shadow-md">
+                    <img src="https://www.gstatic.com/images/branding/product/1x/gsa_512dp.png"
+                        class="w-4 h-4 bg-white rounded-full p-0.5" alt="Icono de Google">
+                    Sign up with Google
+                </button>
+                <button
+                    class="flex-1 flex items-center justify-center gap-3 bg-[#f0f2f5] text-gray-700 py-3.5 px-4 rounded-xl text-xs font-semibold hover:bg-gray-200 transition-all">
+                    <span class="text-blue-600 text-lg font-black" aria-hidden="true">f</span>
+                    with Facebook
+                </button>
+            </section>
+
+            <div class="relative mb-10 text-center" role="separator">
+                <div class="absolute inset-0 flex items-center">
+                    <div class="w-full border-t border-gray-100"></div>
+                </div>
+                <span class="relative bg-white px-4 text-[10px] text-gray-400 uppercase tracking-[0.2em]">Or sign up
+                    using your email</span>
+            </div>
+
+            <form action="#" method="POST" class="space-y-5">
+                <fieldset class="space-y-5">
+                    <div>
+                        <label for="full-name"
+                            class="block text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-1.5 ml-1">Name</label>
+                        <input type="text" id="full-name" name="name" placeholder="John Doe" required
+                            class="w-full bg-[#f8f9ff] border-none rounded-xl py-3.5 px-5 focus:ring-2 focus:ring-purple-200 outline-none transition-all">
+                    </div>
+
+                    <div>
+                        <label for="contact"
+                            class="block text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-1.5 ml-1">Email
+                            or Phone no.</label>
+                        <input type="text" id="contact" name="contact" placeholder="example@mail.com" required
+                            class="w-full bg-[#f8f9ff] border-none rounded-xl py-3.5 px-5 focus:ring-2 focus:ring-purple-200 outline-none transition-all">
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <section>
+                            <label for="username"
+                                class="block text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-1.5 ml-1">Username</label>
+                            <input type="text" id="username" name="username"
+                                class="w-full bg-[#f8f9ff] border-none rounded-xl py-3.5 px-5 focus:ring-2 focus:ring-purple-200 outline-none transition-all">
+                        </section>
+                        <section>
+                            <label for="password"
+                                class="block text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-1.5 ml-1">Password</label>
+                            <input type="password" id="password" name="password"
+                                class="w-full bg-[#f8f9ff] border-none rounded-xl py-3.5 px-5 focus:ring-2 focus:ring-purple-200 outline-none transition-all">
+                        </section>
+                    </div>
+
+                    <div class="flex items-center gap-3 pt-2">
+                        <input type="checkbox" id="terms" required
+                            class="w-4 h-4 rounded border-gray-300 text-purple-600 focus:ring-purple-500 accent-purple-600 cursor-pointer">
+                        <label for="terms" class="text-[11px] text-gray-500 cursor-pointer">
+                            I agree to all <a href="#" class="text-purple-600 underline">terms</a> and <a href="#"
+                                class="text-purple-600 underline">Privacy Policy</a>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <button type="submit"
+                    class="w-full bg-[#0d0121] text-white py-4 rounded-full font-bold text-sm shadow-xl shadow-purple-900/20 hover:scale-[1.01] active:scale-95 transition-all mt-6">
+                    Sign up
+                </button>
+            </form>
+
+            <footer class="text-center text-[11px] text-gray-400 mt-8">
+                Already have an account? <a href="#" class="text-purple-600 font-bold hover:underline">Log in</a>
+            </footer>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
